@@ -1,0 +1,68 @@
+/* tag 
+ class 
+ id 
+ style tag 
+ style attr */
+
+
+.par.foo.bar{
+    color: blue;
+}
+p#par2.par.text{
+    color: red;
+}
+.par{
+    color: green;
+}
+
+#par2{
+    color: cadetblue;
+}
+.container{
+    color: blue;
+    width: 200px;
+    height: 200px;
+    background-color: aquamarine;
+    margin: 40px;
+    margin-top:40px ;
+    margin-left:40px ;
+    margin-right:40px ;
+    margin-bottom:40px ;
+    margin: 40px 40px;
+    margin: 40px 30px 70px 45px;
+margin-left: 10px;
+}
+#par1{
+font-size: 20px;
+color: black;
+}
+#par2{
+font-size: 20px;
+color: black;
+}
+#par3{
+font-size: 20px;
+color: black;
+}
+#par1,#par2,#par3{
+    font-size: 20px;
+color: black;
+}
+.btn{
+    background-color: blanchedalmond;
+}
+.btn:hover{
+    background-color: red;
+    color: white;
+}
+.container p:not(.btn){
+    opacity:0.5
+}
+.demo-text::first-line{
+    text-decoration: underline;
+}
+.demo-text::before{
+    content: '*';
+}
+.demo-text::after{
+}
